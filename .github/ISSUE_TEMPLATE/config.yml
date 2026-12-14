@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Security Vulnerability Reporting
+    url: https://github.com/DCSOL-Software/.github/blob/main/SECURITY.md
+    about: Review our security policy before privately reporting a potential vulnerability.
+
+  - name: General Support
+    url: https://github.com/DCSOL-Software/.github/blob/main/SUPPORT.md
+    about: Review our support guidelines for installation, configuration, compatibility, and troubleshooting assistance.
+
+  - name: DCSOL Software Website
+    url: https://www.dcsol.com/software/
+    about: Visit our official website for additional software and project information.
