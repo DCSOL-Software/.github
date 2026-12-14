@@ -1,0 +1,95 @@
+name: Feature Request
+description: Suggest a new feature or enhancement.
+title: "[Feature]: "
+labels:
+  - enhancement
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve DCSOL-Software.
+
+        Before submitting a feature request, please review the
+        project documentation, contribution guidelines, and
+        existing issues.
+
+        Acceptance of a feature request does not guarantee
+        implementation or establish a development timeline.
+
+  - type: checkboxes
+    id: preliminary-checks
+    attributes:
+      label: Preliminary Checks
+      description: Please confirm the following before submitting your request.
+      options:
+        - label: I have reviewed the available project documentation.
+          required: true
+        - label: I have searched existing issues for similar requests.
+          required: true
+
+  - type: textarea
+    id: feature-description
+    attributes:
+      label: Proposed Feature
+      description: Provide a clear description of the proposed feature or enhancement.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: Problem or Limitation
+      description: Describe the problem or limitation that this feature would address.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-benefits
+    attributes:
+      label: Expected Benefits
+      description: Explain how this feature would benefit users or improve the software.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-cases
+    attributes:
+      label: Use Cases
+      description: Provide examples of how the proposed feature would be used.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Describe any alternative solutions or approaches you have considered.
+    validations:
+      required: false
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility Considerations
+      description: Identify any known compatibility, security, performance, or implementation considerations.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-information
+    attributes:
+      label: Additional Information
+      description: Provide any additional context, references, screenshots, or examples.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: final-confirmation
+    attributes:
+      label: Final Confirmation
+      options:
+        - label: I have removed credentials, personal information, and other sensitive data from this request.
+          required: true
+        - label: I understand that submission does not guarantee implementation.
+          required: true
