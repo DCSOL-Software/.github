@@ -1,0 +1,150 @@
+name: Bug Report
+description: Report a software defect or unexpected behavior.
+title: "[Bug]: "
+labels:
+  - bug
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve DCSOL-Software.
+
+        Before submitting a bug report, please review the project documentation,
+        contribution guidelines, and existing issues.
+
+        **Do not report security vulnerabilities using this form.**
+        Report potential security vulnerabilities privately in accordance
+        with the applicable Security Policy.
+
+  - type: checkboxes
+    id: preliminary-checks
+    attributes:
+      label: Preliminary Checks
+      description: Please confirm the following before submitting your report.
+      options:
+        - label: I have reviewed the available project documentation.
+          required: true
+        - label: I have searched existing issues for duplicate reports.
+          required: true
+        - label: This report does not contain a security vulnerability.
+          required: true
+
+  - type: input
+    id: software-version
+    attributes:
+      label: Software Version
+      description: Specify the affected software version.
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Provide relevant operating system, platform, runtime, and dependency versions.
+      placeholder: |
+        Operating system:
+        Platform or application:
+        Runtime version:
+        Database version:
+        Browser:
+        Other relevant information:
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Provide a clear and concise description of the problem.
+      placeholder: Describe the issue you encountered.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Provide detailed steps that allow the problem to be reproduced.
+      placeholder: |
+        1. Navigate to...
+        2. Configure...
+        3. Perform...
+        4. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: Describe what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual Behavior
+      description: Describe what actually happened.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: reproducibility
+    attributes:
+      label: Reproducibility
+      description: How frequently does the problem occur?
+      options:
+        - Always
+        - Frequently
+        - Intermittently
+        - Occurred once
+        - Unable to determine
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Messages and Logs
+      description: Provide relevant error messages or log entries. Remove all sensitive information.
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Attachments
+      description: Attach relevant screenshots or files that help demonstrate the problem.
+    validations:
+      required: false
+
+  - type: textarea
+    id: troubleshooting
+    attributes:
+      label: Troubleshooting Performed
+      description: Describe any troubleshooting steps or temporary workarounds already attempted.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-information
+    attributes:
+      label: Additional Information
+      description: Provide any other information that may assist with investigating the issue.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Submission Confirmation
+      options:
+        - label: I have removed passwords, credentials, access tokens, personal information, and other sensitive data from this report.
+          required: true
+        - label: I understand that support is provided on a best-effort basis and that specific response or resolution times are not guaranteed.
+          required: true
